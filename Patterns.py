@@ -77,7 +77,7 @@ def p13(n):
         print()
 
 def p14(n):
-    alph = "ABCDEFGHIJKLMNO"
+    alph = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     for i in range(n):
         for j in range(i+1):
             print(alph[j], end = "")
@@ -148,4 +148,33 @@ def p22(n):
             print(n-val, end = " ")
         print()
 
-p2(11)
+
+import turtle
+
+screen = turtle.Screen()
+screen.bgcolor("black")
+screen.title("Heart")
+screen.setup(width=800, height=600)
+
+pen = turtle.Turtle()
+pen.color("red")
+pen.fillcolor("red")
+pen.pensize(3)
+pen.speed(3)
+
+# Position the turtle so the heart is centered
+pen.penup()
+pen.goto(0, -150)
+pen.pendown()
+
+pen.begin_fill()
+pen.left(140)
+pen.forward(180)
+pen.circle(-90, 200)
+pen.left(120)
+pen.circle(-90, 200)
+pen.forward(180)
+pen.end_fill()
+
+pen.hideturtle()
+turtle.done()
